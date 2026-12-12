@@ -2,7 +2,7 @@
 """The 3-Ingredient Home Recipe entry (Mola, @mola000011).
 
 Writes one 3-ingredient recipe line to $MAKEFUN_OUTPUT_DIR/entry.txt
-(UTF-8, 1-160 chars). Stdlib only, deterministic, no network.
+(UTF-8, 1-160 chars). Stdlib only, deterministic, no network, no clock.
 """
 
 import os
